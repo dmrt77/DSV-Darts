@@ -1,10 +1,10 @@
 {
-  "schema": 4,
+  "schema": 5,
   "key": "dartarossa",
   "eventId": 6637,
   "phaseId": 10217,
   "teamName": "1.DSV Reutlingen Dartarossa",
-  "updatedAt": "2026-12-02T08:45:12.022Z",
+  "updatedAt": "2026-12-02T10:21:08.574Z",
   "seasonAvg": 64.104615336022,
   "leagueTeams": [
     {
@@ -275,5 +275,12 @@
       "status": "OPEN",
       "lastUpdate": "2026-07-31T16:39:39"
     }
-  ]
+  ],
+  "playerStats": [],
+  "teamDarts": {
+    "d9": null,
+    "d12": null,
+    "d15": null,
+    "d18": null
+  }
 }

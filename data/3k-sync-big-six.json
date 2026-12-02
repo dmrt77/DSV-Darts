@@ -1,10 +1,10 @@
 {
-  "schema": 4,
+  "schema": 5,
   "key": "bigSix",
   "eventId": 6639,
   "phaseId": 10219,
   "teamName": "1.DSV Reutlingen Big Six",
-  "updatedAt": "2026-12-02T08:45:25.021Z",
+  "updatedAt": "2026-12-02T10:21:25.189Z",
   "seasonAvg": 50.31623823593824,
   "leagueTeams": [
     {
@@ -252,5 +252,12 @@
       "status": "OPEN",
       "lastUpdate": "2026-07-29T12:46:27"
     }
-  ]
+  ],
+  "playerStats": [],
+  "teamDarts": {
+    "d9": null,
+    "d12": null,
+    "d15": null,
+    "d18": null
+  }
 }
