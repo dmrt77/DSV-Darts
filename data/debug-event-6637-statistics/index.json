@@ -1,0 +1,272 @@
+[
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/statistics",
+    "status": 200,
+    "contentType": "application/json",
+    "bytes": 155039,
+    "preview": "[{\"displayName\":\"Blankenhorn, Florian & Jäger, Tobias\",\"duration\":442,\"type\":\"MATCH\",\"playerIndex\":0,\"playerPosition\":0,\"legIndex\":0,\"setIndex\":0,\"won\":true,\"draw\":false,\"numberOfPlayers\":0,\"dartsTotal\":58,\"scoreTotal\":1503,\"dartsFirst9\":27,\"scoreFirst9\":657,\"dartsFirst12\":36,\"scoreFirst12\":880,\"dar",
+    "json": true,
+    "file": "backend6_3k_darts_com_2k_backend6_api_v1_frontend_event_6637_statistics.json"
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/statistics/statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/player-statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/participant-statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/performance-statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/statistic",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/stats",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/statistics?phaseId=10217",
+    "status": 200,
+    "contentType": "application/json",
+    "bytes": 155039,
+    "preview": "[{\"displayName\":\"Blankenhorn, Florian & Jäger, Tobias\",\"duration\":442,\"type\":\"MATCH\",\"playerIndex\":0,\"playerPosition\":0,\"legIndex\":0,\"setIndex\":0,\"won\":true,\"draw\":false,\"numberOfPlayers\":0,\"dartsTotal\":58,\"scoreTotal\":1503,\"dartsFirst9\":27,\"scoreFirst9\":657,\"dartsFirst12\":36,\"scoreFirst12\":880,\"dar",
+    "json": true,
+    "file": "backend6_3k_darts_com_2k_backend6_api_v1_frontend_event_6637_statistics_phaseId_10217.json"
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/player-statistics?phaseId=10217",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/participant-statistics?phaseId=10217",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/performance-statistics?phaseId=10217",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/phase/10217/statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/phase/10217/player-statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/phase/10217/participant-statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/event/6637/phase/10217/performance-statistics",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/statistics/event/6637",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/statistics/event/6637?phaseId=10217",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/statistics?eventId=6637",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend6.3k-darts.com/2k-backend6/api/v1/frontend/statistics?eventId=6637&phaseId=10217",
+    "status": 404,
+    "contentType": null,
+    "bytes": 0,
+    "preview": ""
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 283,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/statistics for request '/2k-events/api/v1/event/6637/statistics'.\",\"message\":\"No static resource api/v1/event/6637/statistics for request '/2k-events/api/v1/event/6637/statistics'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:43\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/statistics/statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 327,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/statistics/statistics for request '/2k-events/api/v1/event/6637/statistics/statistics'.\",\"message\":\"No static resource api/v1/event/6637/statistics/statistics for request '/2k-events/api/v1/event/6637/statistics/statistics'.\",\"status\":500,\"timest"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/player-statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 311,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/player-statistics for request '/2k-events/api/v1/event/6637/player-statistics'.\",\"message\":\"No static resource api/v1/event/6637/player-statistics for request '/2k-events/api/v1/event/6637/player-statistics'.\",\"status\":500,\"timestamp\":\"02-12-2026"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/participant-statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 331,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/participant-statistics for request '/2k-events/api/v1/event/6637/participant-statistics'.\",\"message\":\"No static resource api/v1/event/6637/participant-statistics for request '/2k-events/api/v1/event/6637/participant-statistics'.\",\"status\":500,\"ti"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/performance-statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 331,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/performance-statistics for request '/2k-events/api/v1/event/6637/performance-statistics'.\",\"message\":\"No static resource api/v1/event/6637/performance-statistics for request '/2k-events/api/v1/event/6637/performance-statistics'.\",\"status\":500,\"ti"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/statistic",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 279,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/statistic for request '/2k-events/api/v1/event/6637/statistic'.\",\"message\":\"No static resource api/v1/event/6637/statistic for request '/2k-events/api/v1/event/6637/statistic'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:44\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/stats",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 263,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/stats for request '/2k-events/api/v1/event/6637/stats'.\",\"message\":\"No static resource api/v1/event/6637/stats for request '/2k-events/api/v1/event/6637/stats'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:44\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/statistics?phaseId=10217",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 283,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/statistics for request '/2k-events/api/v1/event/6637/statistics'.\",\"message\":\"No static resource api/v1/event/6637/statistics for request '/2k-events/api/v1/event/6637/statistics'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:44\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/player-statistics?phaseId=10217",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 311,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/player-statistics for request '/2k-events/api/v1/event/6637/player-statistics'.\",\"message\":\"No static resource api/v1/event/6637/player-statistics for request '/2k-events/api/v1/event/6637/player-statistics'.\",\"status\":500,\"timestamp\":\"02-12-2026"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/participant-statistics?phaseId=10217",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 331,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/participant-statistics for request '/2k-events/api/v1/event/6637/participant-statistics'.\",\"message\":\"No static resource api/v1/event/6637/participant-statistics for request '/2k-events/api/v1/event/6637/participant-statistics'.\",\"status\":500,\"ti"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/performance-statistics?phaseId=10217",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 331,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/performance-statistics for request '/2k-events/api/v1/event/6637/performance-statistics'.\",\"message\":\"No static resource api/v1/event/6637/performance-statistics for request '/2k-events/api/v1/event/6637/performance-statistics'.\",\"status\":500,\"ti"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/phase/10217/statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 331,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/phase/10217/statistics for request '/2k-events/api/v1/event/6637/phase/10217/statistics'.\",\"message\":\"No static resource api/v1/event/6637/phase/10217/statistics for request '/2k-events/api/v1/event/6637/phase/10217/statistics'.\",\"status\":500,\"ti"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/phase/10217/player-statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 359,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/phase/10217/player-statistics for request '/2k-events/api/v1/event/6637/phase/10217/player-statistics'.\",\"message\":\"No static resource api/v1/event/6637/phase/10217/player-statistics for request '/2k-events/api/v1/event/6637/phase/10217/player-st"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/phase/10217/participant-statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 379,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/phase/10217/participant-statistics for request '/2k-events/api/v1/event/6637/phase/10217/participant-statistics'.\",\"message\":\"No static resource api/v1/event/6637/phase/10217/participant-statistics for request '/2k-events/api/v1/event/6637/phase/"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/event/6637/phase/10217/performance-statistics",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 379,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/event/6637/phase/10217/performance-statistics for request '/2k-events/api/v1/event/6637/phase/10217/performance-statistics'.\",\"message\":\"No static resource api/v1/event/6637/phase/10217/performance-statistics for request '/2k-events/api/v1/event/6637/phase/"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/statistics/event/6637",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 283,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/statistics/event/6637 for request '/2k-events/api/v1/statistics/event/6637'.\",\"message\":\"No static resource api/v1/statistics/event/6637 for request '/2k-events/api/v1/statistics/event/6637'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:45\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/statistics/event/6637?phaseId=10217",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 283,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/statistics/event/6637 for request '/2k-events/api/v1/statistics/event/6637'.\",\"message\":\"No static resource api/v1/statistics/event/6637 for request '/2k-events/api/v1/statistics/event/6637'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:45\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/statistics?eventId=6637",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 239,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/statistics for request '/2k-events/api/v1/statistics'.\",\"message\":\"No static resource api/v1/statistics for request '/2k-events/api/v1/statistics'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:45\"}"
+  },
+  {
+    "url": "https://backend-events.3k-darts.com/2k-events/api/v1/statistics?eventId=6637&phaseId=10217",
+    "status": 500,
+    "contentType": "application/json",
+    "bytes": 239,
+    "preview": "{\"debugMessage\":\"No static resource api/v1/statistics for request '/2k-events/api/v1/statistics'.\",\"message\":\"No static resource api/v1/statistics for request '/2k-events/api/v1/statistics'.\",\"status\":500,\"timestamp\":\"02-12-2026 12:42:46\"}"
+  }
+]
