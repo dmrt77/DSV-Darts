@@ -1,0 +1,22 @@
+name: V24 Test automatische Bestleistungen
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Bestleistungen fuer Dartarossa und Big Six lesen
+        run: node scripts/v24-highlights-test.js
+      - name: Testdaten herunterladen ermoeglichen
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v24-highlights-test
+          path: data/v24-highlights-test/
+          if-no-files-found: warn
