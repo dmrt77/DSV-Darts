@@ -1,6 +1,7 @@
 // Dartarossa V24: ausschließlich optischer Feinschliff.
 // Die eingefrorene V23-Geschaeftslogik bleibt unveraendert eingebunden.
 import './app-v23.js';
+import './app-v24-diagramme.js';
 
 const STYLE_ID = 'dartarossa-v24-optik';
 const LEGEND_ID = 'dartarossa-v24-ranglegende';
