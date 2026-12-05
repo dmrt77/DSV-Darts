@@ -4,58 +4,58 @@
   "eventId": 6637,
   "phaseId": 10217,
   "teamName": "1.DSV Reutlingen Dartarossa",
-  "updatedAt": "2026-12-05T13:23:00.411Z",
-  "seasonAvg": 64.104615336022,
+  "updatedAt": "2026-12-05T19:11:25.649Z",
+  "seasonAvg": 64.61448784813732,
   "leagueTeams": [
     {
       "name": "DC Urbach 2",
-      "played": 5,
-      "seasonAvg": 66.85888242921712
-    },
-    {
-      "name": "SG Reichenbach 1 (1)",
-      "played": 5,
-      "seasonAvg": 65.91148097757883
+      "played": 6,
+      "seasonAvg": 67.15756477846715
     },
     {
       "name": "DFO Eagle One",
-      "played": 4,
-      "seasonAvg": 65.19316485834945
+      "played": 5,
+      "seasonAvg": 66.05823683000717
+    },
+    {
+      "name": "SG Reichenbach 1 (1)",
+      "played": 6,
+      "seasonAvg": 65.69982305285494
     },
     {
       "name": "1.DSV Reutlingen Dartarossa",
-      "played": 6,
-      "seasonAvg": 64.104615336022
-    },
-    {
-      "name": "TSV Oberensingen Jäger`s Knights 1 (1)",
-      "played": 6,
-      "seasonAvg": 63.62544498876076
+      "played": 7,
+      "seasonAvg": 64.61448784813732
     },
     {
       "name": "DC OA Lauffen 1",
-      "played": 6,
-      "seasonAvg": 63.459632848050525
+      "played": 7,
+      "seasonAvg": 63.73159144960258
+    },
+    {
+      "name": "TSV Oberensingen Jäger`s Knights 1 (1)",
+      "played": 7,
+      "seasonAvg": 63.3336337578999
     },
     {
       "name": "MTV Ludwigsburg Darts 1",
-      "played": 6,
-      "seasonAvg": 63.09076642252641
+      "played": 7,
+      "seasonAvg": 63.2268916805911
     },
     {
       "name": "TuS 1899 Freiberg",
-      "played": 6,
-      "seasonAvg": 61.96996221450048
+      "played": 7,
+      "seasonAvg": 63.06840352924733
     },
     {
       "name": "SV Salamander Kornwestheim 1",
-      "played": 6,
-      "seasonAvg": 61.95395016142399
+      "played": 7,
+      "seasonAvg": 60.99642046649656
     },
     {
       "name": "TSG-HN B-Seite 1",
-      "played": 6,
-      "seasonAvg": 60.010124125526936
+      "played": 7,
+      "seasonAvg": 60.05088350877505
     }
   ],
   "matches": [
@@ -162,8 +162,14 @@
       "home": "MTV Ludwigsburg Darts 1",
       "away": "1.DSV Reutlingen Dartarossa",
       "opponent": "MTV Ludwigsburg Darts 1",
-      "status": "OPEN",
-      "lastUpdate": "2026-11-22T05:45:22"
+      "status": "FINISH",
+      "lastUpdate": "2026-12-05T20:10:01",
+      "homeAvg": 64.04364322897926,
+      "awayAvg": 67.6737229208292,
+      "ownAvg": 67.6737229208292,
+      "oppAvg": 64.04364322897926,
+      "diff": 3.630079691849943,
+      "result": "7:5"
     },
     {
       "day": 8,
@@ -300,22 +306,22 @@
     {
       "name": "Allzeit, Wolfram",
       "participantId": 161322,
-      "d9": 66.41121495327103,
-      "d9Count": 321,
-      "d9Darts": 321,
-      "d9Score": 7106,
-      "d12": 68.44055944055944,
-      "d12Count": 429,
-      "d12Darts": 429,
-      "d12Score": 9787,
-      "d15": 67.25139664804469,
-      "d15Count": 537,
-      "d15Darts": 537,
-      "d15Score": 12038,
-      "d18": 67.06603773584905,
-      "d18Count": 636,
-      "d18Darts": 636,
-      "d18Score": 14218
+      "d9": 67.9453125,
+      "d9Count": 384,
+      "d9Darts": 384,
+      "d9Score": 8697,
+      "d12": 68.76608187134502,
+      "d12Count": 513,
+      "d12Darts": 513,
+      "d12Score": 11759,
+      "d15": 67.80373831775701,
+      "d15Count": 642,
+      "d15Darts": 642,
+      "d15Score": 14510,
+      "d18": 67.06299212598425,
+      "d18Count": 762,
+      "d18Darts": 762,
+      "d18Score": 17034
     },
     {
       "name": "Elsasser, Mattis",
@@ -340,22 +346,22 @@
     {
       "name": "Haller, Dennis",
       "participantId": 160998,
-      "d9": 70.72727272727273,
-      "d9Count": 198,
-      "d9Darts": 198,
-      "d9Score": 4668,
-      "d12": 71.92045454545455,
-      "d12Count": 264,
-      "d12Darts": 264,
-      "d12Score": 6329,
-      "d15": 73.02752293577981,
-      "d15Count": 327,
-      "d15Darts": 327,
-      "d15Score": 7960,
-      "d18": 73.73766233766234,
-      "d18Count": 385,
-      "d18Darts": 385,
-      "d18Score": 9463
+      "d9": 70.13793103448276,
+      "d9Count": 261,
+      "d9Darts": 261,
+      "d9Score": 6102,
+      "d12": 72.70689655172414,
+      "d12Count": 348,
+      "d12Darts": 348,
+      "d12Score": 8434,
+      "d15": 72.76388888888889,
+      "d15Count": 432,
+      "d15Darts": 432,
+      "d15Score": 10478,
+      "d18": 73.60861056751467,
+      "d18Count": 511,
+      "d18Darts": 511,
+      "d18Score": 12538
     },
     {
       "name": "Haupter, Nico",
@@ -380,42 +386,42 @@
     {
       "name": "Lins, Kolja",
       "participantId": 155045,
-      "d9": 80.90990990990991,
-      "d9Count": 333,
-      "d9Darts": 333,
-      "d9Score": 8981,
-      "d12": 81.08783783783784,
-      "d12Count": 444,
-      "d12Darts": 444,
-      "d12Score": 12001,
-      "d15": 81.06557377049181,
-      "d15Count": 549,
-      "d15Darts": 549,
-      "d15Score": 14835,
-      "d18": 78.79591836734694,
-      "d18Count": 637,
-      "d18Darts": 637,
-      "d18Score": 16731
+      "d9": 78.3030303030303,
+      "d9Count": 396,
+      "d9Darts": 396,
+      "d9Score": 10336,
+      "d12": 79.52272727272727,
+      "d12Count": 528,
+      "d12Darts": 528,
+      "d12Score": 13996,
+      "d15": 79.31651376146789,
+      "d15Count": 654,
+      "d15Darts": 654,
+      "d15Score": 17291,
+      "d18": 77.35826771653544,
+      "d18Count": 762,
+      "d18Darts": 762,
+      "d18Score": 19649
     },
     {
       "name": "Maric, Dragan",
       "participantId": 155049,
-      "d9": 50.666666666666664,
-      "d9Count": 90,
-      "d9Darts": 90,
-      "d9Score": 1520,
-      "d12": 56.3,
-      "d12Count": 120,
-      "d12Darts": 120,
-      "d12Score": 2252,
-      "d15": 60.56,
-      "d15Count": 150,
-      "d15Darts": 150,
-      "d15Score": 3028,
-      "d18": 58.38333333333333,
-      "d18Count": 180,
-      "d18Darts": 180,
-      "d18Score": 3503
+      "d9": 53.94444444444444,
+      "d9Count": 162,
+      "d9Darts": 162,
+      "d9Score": 2913,
+      "d12": 57.541666666666664,
+      "d12Count": 216,
+      "d12Darts": 216,
+      "d12Score": 4143,
+      "d15": 60.96666666666667,
+      "d15Count": 270,
+      "d15Darts": 270,
+      "d15Score": 5487,
+      "d18": 61.56481481481482,
+      "d18Count": 324,
+      "d18Darts": 324,
+      "d18Score": 6649
     },
     {
       "name": "Stangl, Kevin-Aaron",
@@ -460,27 +466,27 @@
   ],
   "teamDarts": {
     "d9": {
-      "avg": 68.23090586145648,
-      "darts": 1689,
-      "score": 38414,
+      "avg": 67.98,
+      "darts": 1950,
+      "score": 44187,
       "players": 9
     },
     "d12": {
-      "avg": 70.15896980461812,
-      "darts": 2252,
-      "score": 52666,
+      "avg": 69.95653846153846,
+      "darts": 2600,
+      "score": 60629,
       "players": 9
     },
     "d15": {
-      "avg": 69.90727532097004,
-      "darts": 2804,
-      "score": 65340,
+      "avg": 69.6928064217351,
+      "darts": 3239,
+      "score": 75245,
       "players": 9
     },
     "d18": {
-      "avg": 68.608104021772,
-      "darts": 3307,
-      "score": 75629,
+      "avg": 68.63949843260188,
+      "darts": 3828,
+      "score": 87584,
       "players": 9
     }
   }

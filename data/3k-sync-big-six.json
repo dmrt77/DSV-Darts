@@ -4,8 +4,8 @@
   "eventId": 6639,
   "phaseId": 10219,
   "teamName": "1.DSV Reutlingen Big Six",
-  "updatedAt": "2026-12-05T13:23:13.475Z",
-  "seasonAvg": 50.31623823593824,
+  "updatedAt": "2026-12-05T19:11:41.979Z",
+  "seasonAvg": 51.055835251514935,
   "leagueTeams": [
     {
       "name": "DC Wolfsölden 5 (1)",
@@ -14,43 +14,43 @@
     },
     {
       "name": "TSV Korntal 1",
-      "played": 4,
-      "seasonAvg": 59.17088880732672
+      "played": 5,
+      "seasonAvg": 58.672288085731815
     },
     {
       "name": "TV Unterboihingen 1 Turtles",
-      "played": 5,
-      "seasonAvg": 56.463431527813704
-    },
-    {
-      "name": "DFO Bat Four",
-      "played": 5,
-      "seasonAvg": 55.00729852303105
+      "played": 6,
+      "seasonAvg": 57.689438407398704
     },
     {
       "name": "Jägerstüble",
-      "played": 5,
-      "seasonAvg": 54.228771537877435
+      "played": 6,
+      "seasonAvg": 54.814375862030296
+    },
+    {
+      "name": "DFO Bat Four",
+      "played": 6,
+      "seasonAvg": 54.612600205897905
     },
     {
       "name": "Blackout´s 1",
-      "played": 5,
-      "seasonAvg": 53.77205290588002
+      "played": 6,
+      "seasonAvg": 54.04162006326596
     },
     {
       "name": "SDC Wire Kings 1",
-      "played": 5,
-      "seasonAvg": 53.735928659825355
+      "played": 6,
+      "seasonAvg": 54.02780505156053
     },
     {
       "name": "SG Reichenbach 2",
-      "played": 4,
-      "seasonAvg": 52.72459421540656
+      "played": 5,
+      "seasonAvg": 52.95136292459978
     },
     {
       "name": "1.DSV Reutlingen Big Six",
-      "played": 5,
-      "seasonAvg": 50.31623823593824
+      "played": 6,
+      "seasonAvg": 51.055835251514935
     }
   ],
   "matches": [
@@ -145,8 +145,14 @@
       "home": "1.DSV Reutlingen Big Six",
       "away": "DFO Bat Four",
       "opponent": "DFO Bat Four",
-      "status": "OPEN",
-      "lastUpdate": "2026-10-06T19:42:01"
+      "status": "FINISH",
+      "lastUpdate": "2026-12-05T19:00:15",
+      "homeAvg": 54.753820329398415,
+      "awayAvg": 52.6391086202322,
+      "ownAvg": 54.753820329398415,
+      "oppAvg": 52.6391086202322,
+      "diff": 2.1147117091662153,
+      "result": "9:3"
     },
     {
       "day": 8,
@@ -277,42 +283,42 @@
     {
       "name": "Damrau, Marlon",
       "participantId": 211771,
-      "d9": 78.74074074074075,
-      "d9Count": 81,
-      "d9Darts": 81,
-      "d9Score": 2126,
-      "d12": 81.52777777777777,
-      "d12Count": 108,
-      "d12Darts": 108,
-      "d12Score": 2935,
-      "d15": 79.81343283582089,
-      "d15Count": 134,
-      "d15Darts": 134,
-      "d15Score": 3565,
-      "d18": 76.25316455696202,
-      "d18Count": 158,
-      "d18Darts": 158,
-      "d18Score": 4016
+      "d9": 74.76785714285714,
+      "d9Count": 168,
+      "d9Darts": 168,
+      "d9Score": 4187,
+      "d12": 78.12,
+      "d12Count": 225,
+      "d12Darts": 225,
+      "d12Score": 5859,
+      "d15": 75.96085409252669,
+      "d15Count": 281,
+      "d15Darts": 281,
+      "d15Score": 7115,
+      "d18": 71.63283582089552,
+      "d18Count": 335,
+      "d18Darts": 335,
+      "d18Score": 7999
     },
     {
       "name": "Denzel, Eberhard",
       "participantId": 161150,
-      "d9": 61.214285714285715,
-      "d9Count": 294,
-      "d9Darts": 294,
-      "d9Score": 5999,
-      "d12": 60.02290076335878,
-      "d12Count": 393,
-      "d12Darts": 393,
-      "d12Score": 7863,
-      "d15": 59.83536585365854,
-      "d15Count": 492,
-      "d15Darts": 492,
-      "d15Score": 9813,
-      "d18": 59.50761421319797,
-      "d18Count": 591,
-      "d18Darts": 591,
-      "d18Score": 11723
+      "d9": 60.34426229508197,
+      "d9Count": 366,
+      "d9Darts": 366,
+      "d9Score": 7362,
+      "d12": 59.19631901840491,
+      "d12Count": 489,
+      "d12Darts": 489,
+      "d12Score": 9649,
+      "d15": 58.5,
+      "d15Count": 612,
+      "d15Darts": 612,
+      "d15Score": 11934,
+      "d18": 57.95510204081633,
+      "d18Count": 735,
+      "d18Darts": 735,
+      "d18Score": 14199
     },
     {
       "name": "Gröger, Nicolas",
@@ -357,22 +363,22 @@
     {
       "name": "Rozsypalek, Daniel",
       "participantId": 161154,
-      "d9": 61.5,
-      "d9Count": 54,
-      "d9Darts": 54,
-      "d9Score": 1107,
-      "d12": 60.125,
-      "d12Count": 72,
-      "d12Darts": 72,
-      "d12Score": 1443,
-      "d15": 58.1,
-      "d15Count": 90,
-      "d15Darts": 90,
-      "d15Score": 1743,
-      "d18": 58.55555555555556,
-      "d18Count": 108,
-      "d18Darts": 108,
-      "d18Score": 2108
+      "d9": 62.93181818181818,
+      "d9Count": 132,
+      "d9Darts": 132,
+      "d9Score": 2769,
+      "d12": 62.33898305084746,
+      "d12Count": 177,
+      "d12Darts": 177,
+      "d12Score": 3678,
+      "d15": 60.83783783783784,
+      "d15Count": 222,
+      "d15Darts": 222,
+      "d15Score": 4502,
+      "d18": 60.86516853932584,
+      "d18Count": 267,
+      "d18Darts": 267,
+      "d18Score": 5417
     },
     {
       "name": "Sanna, Franko",
@@ -397,22 +403,22 @@
     {
       "name": "Valkanis, Achilleas",
       "participantId": 190787,
-      "d9": 63.111111111111114,
-      "d9Count": 81,
-      "d9Darts": 81,
-      "d9Score": 1704,
-      "d12": 64.30555555555556,
-      "d12Count": 108,
-      "d12Darts": 108,
-      "d12Score": 2315,
-      "d15": 64.75555555555556,
-      "d15Count": 135,
-      "d15Darts": 135,
-      "d15Score": 2914,
-      "d18": 65.31481481481481,
-      "d18Count": 162,
-      "d18Darts": 162,
-      "d18Score": 3527
+      "d9": 62.3125,
+      "d9Count": 144,
+      "d9Darts": 144,
+      "d9Score": 2991,
+      "d12": 65.703125,
+      "d12Count": 192,
+      "d12Darts": 192,
+      "d12Score": 4205,
+      "d15": 64.7,
+      "d15Count": 240,
+      "d15Darts": 240,
+      "d15Score": 5176,
+      "d18": 63.885416666666664,
+      "d18Count": 288,
+      "d18Darts": 288,
+      "d18Score": 6133
     },
     {
       "name": "Zemke, Michael",
@@ -437,27 +443,27 @@
   ],
   "teamDarts": {
     "d9": {
-      "avg": 56.65738758029978,
-      "darts": 1401,
-      "score": 26459,
+      "avg": 57.904761904761905,
+      "darts": 1701,
+      "score": 32832,
       "players": 9
     },
     "d12": {
-      "avg": 56.42948717948718,
-      "darts": 1872,
-      "score": 35212,
+      "avg": 58.10949868073879,
+      "darts": 2274,
+      "score": 44047,
       "players": 9
     },
     "d15": {
-      "avg": 56.140478223740395,
-      "darts": 2342,
-      "score": 43827,
+      "avg": 57.46907940969782,
+      "darts": 2846,
+      "score": 54519,
       "players": 9
     },
     "d18": {
-      "avg": 56.212099644128116,
-      "darts": 2810,
-      "score": 52652,
+      "avg": 57.107142857142854,
+      "darts": 3416,
+      "score": 65026,
       "players": 9
     }
   }
