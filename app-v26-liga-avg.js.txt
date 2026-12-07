@@ -36,8 +36,12 @@
   async function update() {
     const mine = key();
     const current = ++generation;
-    panel.hidden = !mine;
-    if (!mine) return;
+    panel.hidden = false;
+    if (!mine) {
+      body.replaceChildren();
+      note.textContent = 'Bitte Dartarossa oder Big Six auswählen. Für WBL ist keine 3K-Liga-AVG-Tabelle vorgesehen.';
+      return;
+    }
     body.replaceChildren();
     note.textContent = 'Lade Liga-AVG aus den vorhandenen 3K-Daten …';
     try {
@@ -67,5 +71,12 @@
   el('teamSelect')?.addEventListener('change', () => setTimeout(update, 100));
   el('v26-league-avg-reload')?.addEventListener('click', update);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) update(); });
+  // Die Mannschaftsliste wird asynchron aus Firebase aufgebaut.
+  // Deshalb nicht nur einmal nach 900 ms prüfen.
+  const select = el('teamSelect');
+  if (select) new MutationObserver(() => setTimeout(update, 100)).observe(select, { childList: true, subtree: true });
+  const name = el('teamName');
+  if (name) new MutationObserver(() => setTimeout(update, 100)).observe(name, { childList: true, characterData: true, subtree: true });
   setTimeout(update, 900);
+  setTimeout(update, 3000);
 })();
