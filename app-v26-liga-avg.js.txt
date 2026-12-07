@@ -69,7 +69,14 @@
     }
   }
   el('teamSelect')?.addEventListener('change', () => setTimeout(update, 100));
-  el('v26-league-avg-reload')?.addEventListener('click', update);
+  if (document.body.dataset.mode === 'admin') {
+    document.addEventListener('click', event => {
+      if (event.target.closest('#v26-league-avg-reload')) {
+        event.preventDefault();
+        update();
+      }
+    });
+  }
   document.addEventListener('visibilitychange', () => { if (!document.hidden) update(); });
   // Die Mannschaftsliste wird asynchron aus Firebase aufgebaut.
   // Deshalb nicht nur einmal nach 900 ms prüfen.
