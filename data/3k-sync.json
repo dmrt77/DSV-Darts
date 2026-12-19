@@ -4,7 +4,7 @@
   "eventId": 6637,
   "phaseId": 10217,
   "teamName": "1.DSV Reutlingen Dartarossa",
-  "updatedAt": "2026-12-19T12:15:52.525Z",
+  "updatedAt": "2026-12-19T17:11:02.173Z",
   "seasonAvg": 64.61448784813732,
   "leagueTeams": [
     {
@@ -14,13 +14,13 @@
     },
     {
       "name": "DFO Eagle One",
-      "played": 5,
-      "seasonAvg": 66.05823683000717
+      "played": 6,
+      "seasonAvg": 65.83020705302012
     },
     {
       "name": "SG Reichenbach 1 (1)",
-      "played": 6,
-      "seasonAvg": 65.69982305285494
+      "played": 7,
+      "seasonAvg": 65.47470284509909
     },
     {
       "name": "1.DSV Reutlingen Dartarossa",
